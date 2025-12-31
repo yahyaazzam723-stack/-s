@@ -1,0 +1,46 @@
+:root {
+  --primary-color: #4facfe;
+  --text-color: #333;
+}
+
+body {
+  display: flex; /* لوسط البطاقة في الشاشة */
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f0f2f5;
+  font-family: sans-serif;
+}
+
+.card {
+  background: white;
+  width: 300px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px); /* حركة خفيفة للأعلى عند المرور بالماوس */
+}
+
+.card-image {
+  height: 120px;
+  background: linear-gradient(to right, #4facfe 0%, #00f2fe 100%);
+}
+
+.card-info {
+  padding: 20px;
+}
+
+button {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+}
